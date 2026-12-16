@@ -1,0 +1,12 @@
+app = "donut-proxy"
+primary_region = "fra"
+
+[build]
+  dockerfile = "Dockerfile"
+
+[[services]]
+  internal_port = 19133
+  protocol = "udp"
+
+  [[services.ports]]
+    port = 19133
